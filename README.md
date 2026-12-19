@@ -52,9 +52,9 @@ rental-kendaraan-wulan/
 ## Screenshot Website
 Tambahkan screenshot halaman Beranda, daftar kendaraan, formulir pemesanan, dan daftar booking ke folder `screenshots/`, lalu tampilkan di bagian ini. Contoh:
 ```markdown
-![Halaman utama](screenshots/beranda.png)
-![Daftar kendaraan](screenshots/kendaraan.png)
-![Formulir pemesanan](screenshots/pemesanan.png)
+![Halaman utama](assets/beranda.png)
+![Daftar kendaraan](assets/kendaraan.png)
+![Formulir pemesanan](assets/pemesanan.png)
 ```
 
 ## Video Tutorial
