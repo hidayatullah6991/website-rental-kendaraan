@@ -58,7 +58,7 @@ Tambahkan screenshot halaman Beranda, daftar kendaraan, formulir pemesanan, dan 
 ```
 
 ## Video Tutorial
-**Tautan video:** `ISI_TAUTAN_VIDEO_TUTORIAL_DI_SINI`
+**Tautan video:** https://drive.google.com/file/d/1wfMf0GgIdmq45ZL4L_1KKbrFjElu3mSp/view?usp=sharing
 
 Rekomendasi isi video (±30 menit):
 1. Perkenalan, identitas, dan tujuan project.
