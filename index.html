@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Wulan Rent - layanan rental kendaraan mudah, aman, dan transparan.">
+  <title>Wulan Rent | Rental Kendaraan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="#home"><span class="brand-mark">W</span><span>Wulan<span class="brand-accent">Rent.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Beranda</a><a href="#kendaraan">Kendaraan</a><a href="#cara-sewa">Cara Sewa</a><a href="#persyaratan">Persyaratan</a>
+        <a class="nav-cta" href="#pemesanan">Pesan Sekarang <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="live-dot"></span> RENTAL KENDARAAN TERPERCAYA</span>
+          <h1>Perjalanan nyaman,<br><span>dimulai dari sini.</span></h1>
+          <p>Pilih kendaraan yang sesuai kebutuhanmu. Harga transparan, proses mudah, dan kendaraan siap menemani perjalanan.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#kendaraan">Jelajahi Kendaraan <span>→</span></a><a class="text-link" href="#cara-sewa">Pelajari cara sewa ↗</a></div>
+          <div class="hero-proof"><div class="avatar-stack"><span>W</span><span>R</span><span>✓</span></div><div><strong>Praktis & terpercaya</strong><small>Teman perjalanan setiap saat</small></div></div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-glow"></div>
+          <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Mobil modern untuk perjalanan">
+          <div class="floating-card"><span class="float-icon">✦</span><div><strong>Perjalanan lebih mudah</strong><small>Pilih • Pesan • Berangkat</small></div></div>
+          <div class="hero-tag">DRIVE YOUR MOMENT <span>✳</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>FLEKSIBEL UNTUK SETIAP RENCANA</span><div><span>01 / CITY TRIP</span><span>02 / FAMILY TIME</span><span>03 / BUSINESS</span></div></div>
+    </section>
+
+    <section class="stats container">
+      <div><strong>6+</strong><span>Pilihan kendaraan</span></div><div><strong>24/7</strong><span>Layanan pemesanan</span></div><div><strong>100%</strong><span>Harga transparan</span></div><div><strong>Easy</strong><span>Proses praktis</span></div>
+    </section>
+
+    <section class="section container" id="kendaraan">
+      <div class="section-heading">
+        <div><span class="eyebrow">FLEET COLLECTION / 2026</span><h2>Temukan kendaraan<br>yang <span>pas untukmu.</span></h2></div>
+        <p>Dari perjalanan harian hingga liburan bersama keluarga, selalu ada pilihan yang tepat.</p>
+      </div>
+      <div class="filter-row"><div class="filter-tabs" id="filterTabs"><button class="filter active" data-filter="Semua">Semua</button><button class="filter" data-filter="Mobil">Mobil</button><button class="filter" data-filter="Motor">Motor</button></div><span class="availability-note"><i></i> Status ketersediaan diperbarui dari data</span></div>
+      <div class="vehicle-grid" id="vehicleGrid"><div class="loading">Memuat daftar kendaraan...</div></div>
+    </section>
+
+    <section class="process-section" id="cara-sewa">
+      <div class="container">
+        <div class="section-heading light-heading"><div><span class="eyebrow">SIMPLE PROCESS</span><h2>Sewa kendaraan,<br><span>tanpa ribet.</span></h2></div><p>Hanya dengan beberapa langkah sederhana, kendaraan pilihanmu siap digunakan.</p></div>
+        <div class="steps"><article><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Pilih kendaraan</h3><p>Temukan kendaraan sesuai kebutuhan dan anggaranmu.</p></article><article><span class="step-no">02</span><div class="step-icon">▤</div><h3>Isi pemesanan</h3><p>Lengkapi data diri, tanggal sewa, dan durasi penggunaan.</p></article><article><span class="step-no">03</span><div class="step-icon">✓</div><h3>Konfirmasi</h3><p>Tim kami akan menghubungi untuk konfirmasi pesanan.</p></article></div>
+      </div>
+    </section>
+
+    <section class="section container split-section" id="persyaratan">
+      <div class="requirements-art"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Mobil untuk disewa"><div class="art-label"><span>✦</span> RIDE WITH CONFIDENCE</div></div>
+      <div class="requirements-copy"><span class="eyebrow">BEFORE YOU BOOK</span><h2>Persyaratan<br><span>yang sederhana.</span></h2><p>Siapkan dokumen berikut agar proses penyewaan berjalan lancar.</p>
+        <ul class="requirement-list"><li><span>01</span><div><strong>Kartu identitas</strong><small>Fotokopi atau foto KTP yang masih berlaku.</small></div></li><li><span>02</span><div><strong>SIM aktif</strong><small>SIM A untuk mobil atau SIM C untuk motor.</small></div></li><li><span>03</span><div><strong>Kontak yang dapat dihubungi</strong><small>Nomor WhatsApp aktif untuk konfirmasi.</small></div></li><li><span>04</span><div><strong>Uang jaminan (jika diperlukan)</strong><small>Ketentuan jaminan diinformasikan saat konfirmasi.</small></div></li></ul>
+      </div>
+    </section>
+
+    <section class="booking-section" id="pemesanan">
+      <div class="container booking-layout">
+        <div class="booking-intro"><span class="eyebrow">LET'S MAKE IT HAPPEN</span><h2>Siap untuk<br><span>berangkat?</span></h2><p>Isi formulir pemesanan. Pesanan akan tercatat pada daftar booking di halaman ini.</p><div class="contact-note"><span>✉</span><div><strong>Butuh bantuan?</strong><small>Tim Wulan Rent siap membantu proses pemesananmu.</small></div></div></div>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-title"><div><span class="eyebrow">BOOKING FORM</span><h3>Formulir pemesanan</h3></div><span class="form-step">01 — 01</span></div>
+          <div class="form-grid">
+            <label>Nama lengkap<input type="text" id="customerName" placeholder="Masukkan nama lengkap" required minlength="3"></label>
+            <label>Nomor WhatsApp<input type="tel" id="phone" placeholder="08xxxxxxxxxx" required></label>
+            <label class="full">Pilih kendaraan<select id="vehicleSelect" required><option value="">Pilih kendaraan</option></select></label>
+            <label>Tanggal mulai<input type="date" id="startDate" required></label>
+            <label>Durasi sewa<select id="duration" required><option value="1">1 hari</option><option value="2">2 hari</option><option value="3">3 hari</option><option value="4">4 hari</option><option value="5">5 hari</option><option value="7">7 hari</option></select></label>
+          </div>
+          <div class="price-preview"><span>Estimasi total biaya</span><strong id="estimatedPrice">Rp0</strong></div>
+          <button class="btn btn-primary submit-btn" type="submit">Kirim pemesanan <span>→</span></button>
+          <p class="form-disclaimer">*Pemesanan menunggu konfirmasi admin. Data demo tersimpan di browser.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section container booking-list-section">
+      <div class="section-heading compact-heading"><div><span class="eyebrow">BOOKING MANAGEMENT</span><h2>Daftar <span>pemesanan.</span></h2></div><p>Data pemesanan yang ditambahkan dapat dikelola dan dihapus di sini.</p></div>
+      <div class="table-wrap"><table><thead><tr><th>Nama pemesan</th><th>Kendaraan</th><th>Tanggal mulai</th><th>Durasi</th><th>Total</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="bookingTable"><tr><td colspan="7" class="empty-state">Belum ada pemesanan. Yuk, buat pesanan pertamamu!</td></tr></tbody></table></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">W</span><span>Wulan<span class="brand-accent">Rent.</span></span></a><p>Perjalanan yang baik dimulai<br>dari pilihan yang tepat.</p><a href="#home" class="back-top">Kembali ke atas ↑</a></div><div class="container footer-bottom"><span>© 2026 Wulan Rent. Project UAS Pemrograman Web 1.</span><span>Designed by Wulan Febriyani</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>

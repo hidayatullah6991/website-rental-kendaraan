@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota Avanza",
+    "type": "Mobil",
+    "category": "MPV • Family",
+    "price": 350000,
+    "capacity": "7 orang",
+    "transmission": "Manual",
+    "fuel": "Bensin",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Honda Brio",
+    "type": "Mobil",
+    "category": "City Car • Compact",
+    "price": 275000,
+    "capacity": "5 orang",
+    "transmission": "Automatic",
+    "fuel": "Bensin",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Mitsubishi Xpander",
+    "type": "Mobil",
+    "category": "MPV • Premium",
+    "price": 425000,
+    "capacity": "7 orang",
+    "transmission": "Automatic",
+    "fuel": "Bensin",
+    "available": false,
+    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Toyota Innova",
+    "type": "Mobil",
+    "category": "MPV • Comfort",
+    "price": 550000,
+    "capacity": "7 orang",
+    "transmission": "Automatic",
+    "fuel": "Diesel",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Honda Vario 160",
+    "type": "Motor",
+    "category": "Scooter • Urban",
+    "price": 85000,
+    "capacity": "2 orang",
+    "transmission": "Automatic",
+    "fuel": "Bensin",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Yamaha NMAX",
+    "type": "Motor",
+    "category": "Maxi Scooter",
+    "price": 120000,
+    "capacity": "2 orang",
+    "transmission": "Automatic",
+    "fuel": "Bensin",
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=900&q=80"
+  }
+]
